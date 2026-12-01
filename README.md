@@ -107,3 +107,5 @@ The archived panel contains 180 LSOAs and 2,340 LSOA-year rows, of which 2,260 c
 - Coates, D., & Matheson, V. A. (2009). Mega-events and housing costs: raising the rent while raising the roof? International Association of Sports Economists, Working Papers.
 - Cheshire, P., & Sheppard, S. (1995). On the price of land and the value of amenities. *Economica*, 62(246), 247–267.
 - Office for National Statistics. (2023). [Median house prices by lower layer super output area: HPSSA dataset 46](https://www.ons.gov.uk/peoplepopulationandcommunity/housing/datasets/medianpricepaidbylowerlayersuperoutputareahpssadataset46).
+- Office for National Statistics. (2020, July 20). *Lower layer super output areas (December 2001) boundaries EW BFE.* [Dataset](https://geoportal.statistics.gov.uk/datasets/2e0353d746d64408b3637c8f5a7f9ca7_0/explore?location=52.837812%2C-2.487024%2C6)
+- Office for National Statistics. (2020, December 7). *Lower layer super output areas (December 2011) boundaries EW BFC (V3).* [Dataset](https://geoportal.statistics.gov.uk/datasets/ons::lower-layer-super-output-areas-december-2011-boundaries-ew-bfc-v3/about)
